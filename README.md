@@ -148,6 +148,8 @@ git clone https://github.com/Six-Fifteenths/PPIncremental.git
 
 然后双击 `index.html`；或直接开启 GitHub Pages，从网页上访问该仓库。
 
+或者你可以访问 https://ppincremental.pages.dev/ .
+
 ## 致敬
 
 - [Primordial Incremental](https://louigiverona.com/primordial/0.3/) —— Louigi Verona、Sammie
